@@ -7,7 +7,7 @@ while True:
     print("skriv inn regnestykke:")
 
     tall1=float(input("tall? ")) #velger tall 1
-    tall2=float(input("tall? ")) #velger tall 2
+    tall2=float(input("hva vil du", valg "med det?")) #velger tall 2
 
 
     if valg == ("*"):
